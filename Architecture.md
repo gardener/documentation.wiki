@@ -1,1 +1,0 @@
-This page was moved to https://github.com/gardener/gardener/blob/master/docs/concepts/architecture.md.
